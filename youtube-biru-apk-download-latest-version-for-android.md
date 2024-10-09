@@ -14,6 +14,7 @@
 | **Alternatives**          | YouTube Premium (official version with similar premium features)                 |
 
 ---
+**********]**************
 
 ### **What is YouTube Biru?**
 
